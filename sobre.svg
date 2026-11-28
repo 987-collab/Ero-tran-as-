@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8D8CE"/><stop offset="1" stop-color="#171513" stop-opacity="0.55"/></linearGradient></defs>
+<rect width="900" height="1100" fill="#E8D8CE"/><rect width="900" height="1100" fill="url(#g)"/>
+<circle cx="630.0" cy="385.0" r="252.00000000000003" fill="none" stroke="#C6A46A" stroke-opacity="0.5" stroke-width="2"/>
+<circle cx="630.0" cy="385.0" r="162.0" fill="none" stroke="#C6A46A" stroke-opacity="0.35" stroke-width="1"/>
+<text x="450.0" y="1052" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#C6A46A" fill-opacity="0.9">Imagem ilustrativa - substituir pela fotografia real</text>
+</svg>
